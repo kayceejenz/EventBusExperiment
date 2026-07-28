@@ -190,5 +190,3 @@ The `Button` class declares a `Clicked` event. External code subscribes with `+=
 | Library             | Third-party (MediatR)             | Third-party (MediatR)               | Built-in (`event` keyword)         |
 | Testability         | Easy (mock mediator)              | Easy (mock publisher)               | Easy (subscribe/unsubscribe)       |
 | Complexity          | More setup (DI, registration)     | Same as mediator                    | Minimal boilerplate                |
-#   E v e n t B u s E x p e r i m e n t  
- 
